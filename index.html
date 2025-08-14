@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motorola Solutions | The Future of Public Safety in Sioux Falls</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #B8D4E3;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 350px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 400px;
+            }
+        }
+        .flow-arrow {
+            font-size: 2rem;
+            line-height: 1;
+            color: #366E8A;
+        }
+        .icon-bg {
+            background-color: #B8D4E3;
+            color: #003F5C;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <div class="min-h-screen p-4 sm:p-8">
+        <div class="max-w-7xl mx-auto">
+
+            <header class="text-center mb-12 py-8 bg-[#003F5C] text-white rounded-xl shadow-2xl">
+                <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-2">The Future of Public Safety in Sioux Falls</h1>
+                <p class="text-xl md:text-2xl font-light text-[#B8D4E3]">Maximizing Investment & Mitigating Risk with an Integrated Aerial Ecosystem</p>
+            </header>
+
+            <section id="investment" class="mb-12">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+                    <div class="bg-white p-8 rounded-lg shadow-lg">
+                        <p class="text-7xl font-black text-[#003F5C]">$55M</p>
+                        <p class="text-xl font-semibold text-[#366E8A] mt-2">Invested in a State-of-the-Art Public Safety Campus</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-lg">
+                        <p class="text-7xl font-black text-[#003F5C]">42</p>
+                        <p class="text-xl font-semibold text-[#366E8A] mt-2">Acres Purpose-Built for Collaborative, Reality-Based Training</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-lg">
+                        <p class="text-7xl font-black text-[#003F5C]">$80M+</p>
+                        <p class="text-xl font-semibold text-[#366E8A] mt-2">Invested in the Statewide P25 Radio Network</p>
+                    </div>
+                     <div class="bg-white p-8 rounded-lg shadow-lg">
+                        <p class="text-7xl font-black text-[#003F5C]">300+</p>
+                        <p class="text-xl font-semibold text-[#366E8A] mt-2">Troopers Equipped with Mobile Video Systems</p>
+                    </div>
+                </div>
+                <p class="text-center mt-6 text-lg text-[#003F5C] font-medium">South Dakota has built a world-class foundation. Now is the time to equip it with technology that unlocks its full potential.</p>
+            </section>
+
+            <section id="opt" class="mb-12">
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <h2 class="text-3xl font-bold text-center mb-2 text-[#003F5C]">A Force Multiplier for Operation Prairie Thunder</h2>
+                    <p class="text-center text-lg mb-8 text-gray-600">The Motorola ecosystem provides the tools to achieve the state's public safety goals with greater efficiency, increased safety, and unprecedented accountability.</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        
+                        <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                            <div class="flex items-center mb-4">
+                                <div class="p-3 rounded-full bg-[#B8D4E3] mr-4">
+                                    <svg class="w-8 h-8 text-[#003F5C]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                                </div>
+                                <h3 class="text-xl font-bold text-[#366E8A]">Amplify Saturation Patrols</h3>
+                            </div>
+                            <p class="text-gray-600 mb-4">Transform patrols into high-precision operations. Drones provide live overwatch, streaming video to APX NEXT radios and Aware to give every trooper instant intelligence for safer outcomes.</p>
+                            <div class="text-right">
+                                <p class="text-3xl font-black text-[#003F5C]">25%</p>
+                                <p class="text-sm font-semibold text-gray-500">Reduction in Time-on-Scene</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                            <div class="flex items-center mb-4">
+                                <div class="p-3 rounded-full bg-[#B8D4E3] mr-4">
+                                    <svg class="w-8 h-8 text-[#003F5C]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path></svg>
+                                </div>
+                                <h3 class="text-xl font-bold text-[#366E8A]">Optimize Aerial Response</h3>
+                            </div>
+                            <p class="text-gray-600 mb-4">Deploy the right asset for every mission. Augment high-cost helicopters and planes with tactical LEMUR and RESPONDER drones for a tiered response that maximizes effectiveness.</p>
+                            <div class="text-right">
+                                <p class="text-3xl font-black text-[#003F5C]">90%</p>
+                                <p class="text-sm font-semibold text-gray-500">Reduction in Cost-Per-Flight-Hour</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                            <div class="flex items-center mb-4">
+                                <div class="p-3 rounded-full bg-[#B8D4E3] mr-4">
+                                    <svg class="w-8 h-8 text-[#003F5C]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                                </div>
+                                <h3 class="text-xl font-bold text-[#366E8A]">Revolutionize Apprehensions</h3>
+                            </div>
+                            <p class="text-gray-600 mb-4">Turn intelligence into action. Fuse live data from ankle bracelets, ALPR hits, and Brinc calls into Aware to guide fugitive apprehension teams with unmatched precision and safety.</p>
+                            <div class="text-right">
+                                <p class="text-3xl font-black text-[#003F5C]">40%</p>
+                                <p class="text-sm font-semibold text-gray-500">Increase in Apprehension Rate</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                            <div class="flex items-center mb-4">
+                                <div class="p-3 rounded-full bg-[#B8D4E3] mr-4">
+                                    <svg class="w-8 h-8 text-[#003F5C]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12s-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.367 2.684 3 3 0 00-5.367-2.684z"></path></svg>
+                                </div>
+                                <h3 class="text-xl font-bold text-[#366E8A]">Unify Metro Task Forces</h3>
+                            </div>
+                            <p class="text-gray-600 mb-4">Create a true common operating picture by sharing drone video as a dynamic layer in Aware, accessible to all local and county partners on the task force.</p>
+                            <div class="text-right">
+                                <p class="text-3xl font-black text-[#003F5C]">75%</p>
+                                <p class="text-sm font-semibold text-gray-500">Reduction in Radio Traffic</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <section id="evolution" class="mb-12">
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <h2 class="text-3xl font-bold text-center mb-6 text-[#003F5C]">From Reactive Tool to Proactive First Responder</h2>
+                    <p class="text-center text-lg mb-8 text-gray-600">The Drone as a First Responder (DFR) model represents a fundamental paradigm shift, transforming the drone from a piece of equipment into the first asset on scene, delivering critical intelligence before ground units arrive.</p>
+                    <div class="grid grid-cols-1 md:grid-cols-11 gap-4 items-center text-center">
+                        <div class="md:col-span-5 p-4 border-2 border-dashed border-[#75A0B5] rounded-lg">
+                            <h3 class="text-xl font-bold mb-4 text-[#366E8A]">Current UAS Program (Reactive)</h3>
+                            <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-4">
+                                <div class="flex flex-col items-center">
+                                    <span class="text-4xl">🧑‍✈️</span>
+                                    <span class="font-semibold">Officer</span>
+                                </div>
+                                <div class="flow-arrow transform md:rotate-0 rotate-90">→</div>
+                                <div class="flex flex-col items-center">
+                                    <span class="text-4xl">🚓</span>
+                                    <span class="font-semibold">Vehicle</span>
+                                </div>
+                                <div class="flow-arrow transform md:rotate-0 rotate-90">→</div>
+                                <div class="flex flex-col items-center">
+                                    <span class="text-4xl">🚨</span>
+                                    <span class="font-semibold">Scene</span>
+                                </div>
+                                <div class="flow-arrow transform md:rotate-0 rotate-90">→</div>
+                                <div class="flex flex-col items-center">
+                                    <span class="text-4xl">🚁</span>
+                                    <span class="font-semibold">Drone Intel</span>
+                                </div>
+                            </div>
+                            <p class="mt-4 text-gray-500">Intelligence arrives at the speed of traffic.</p>
+                        </div>
+
+                        <div class="hidden md:block flow-arrow text-5xl font-extrabold text-[#003F5C]">⇒</div>
+                        <div class="md:hidden flow-arrow text-5xl font-extrabold text-[#003F5C] transform rotate-90">⇓</div>
+
+                        <div class="md:col-span-5 p-4 bg-[#003F5C] text-white rounded-lg shadow-md">
+                            <h3 class="text-xl font-bold mb-4 text-[#B8D4E3]">DFR with Motorola (Proactive)</h3>
+                            <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-4">
+                                <div class="flex flex-col items-center">
+                                    <span class="text-4xl">📞</span>
+                                    <span class="font-semibold">911 Call</span>
+                                </div>
+                                <div class="flow-arrow transform md:rotate-0 rotate-90 text-white">→</div>
+                                <div class="flex flex-col items-center">
+                                    <span class="text-4xl">🕹️</span>
+                                    <span class="font-semibold">Auto-Launch</span>
+                                </div>
+                                <div class="flow-arrow transform md:rotate-0 rotate-90 text-white">→</div>
+                                <div class="flex flex-col items-center">
+                                    <span class="text-4xl">🛰️</span>
+                                    <span class="font-semibold">Live Intel</span>
+                                </div>
+                                <div class="flow-arrow transform md:rotate-0 rotate-90 text-white">→</div>
+                                <div class="flex flex-col items-center">
+                                    <span class="text-4xl">👮‍♀️🚒</span>
+                                    <span class="font-semibold">All Units</span>
+                                </div>
+                            </div>
+                            <p class="mt-4 text-gray-300">Intelligence arrives in minutes, ahead of response.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="connectivity-backbone" class="mb-12">
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <h2 class="text-3xl font-bold text-center mb-2 text-[#003F5C]">The Connectivity Backbone</h2>
+                    <p class="text-center text-lg mb-8 text-gray-600">Your mission-critical radios are the engine of the ecosystem, transforming every first responder into an intelligent, data-enabled node on the network.</p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+                        <div class="text-center">
+                             <div class="text-6xl p-3 mb-2">📡</div>
+                             <h3 class="text-xl font-semibold text-[#366E8A]">Data to the Edge</h3>
+                             <p class="text-gray-600 mt-2">Stream live drone video, receive critical alerts, and view map locations directly on the devices your personnel carry every day.</p>
+                        </div>
+                        <div class="text-center">
+                             <div class="text-9xl p-3 mb-2 text-[#003F5C]">📻</div>
+                        </div>
+                        <div class="text-center">
+                             <div class="text-6xl p-3 mb-2">🔄</div>
+                             <h3 class="text-xl font-semibold text-[#366E8A]">Unify the Ecosystem</h3>
+                             <p class="text-gray-600 mt-2">Connect every asset—from drones to in-car video to the command center—into a single, seamless network powered by P25, LTE, and Wi-Fi.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="smarter-response-scenarios" class="mb-12">
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <h2 class="text-3xl font-bold text-center mb-2 text-[#003F5C]">Smarter Response, Safer Outcomes</h2>
+                    <p class="text-center text-lg mb-8 text-gray-600">Deploying drones first allows agencies to reserve their most valuable asset—personnel—for the calls that truly require a human response.</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div class="bg-gray-50 p-6 rounded-lg border border-gray-200 text-center">
+                            <div class="text-6xl mb-4">✅</div>
+                            <h3 class="text-2xl font-bold text-[#366E8A]">Clear Calls Faster</h3>
+                            <p class="text-gray-600 my-4">Instantly verify low-acuity 911 calls like "suspicious person" or "debris in road" with a drone, freeing up officers for higher-priority incidents and reducing unnecessary responses.</p>
+                            <div class="bg-[#003F5C] text-white p-4 rounded-lg inline-block">
+                                <p class="text-4xl font-black">25%</p>
+                                <p class="text-sm font-semibold">Fewer Dispatches to False Alarms</p>
+                            </div>
+                        </div>
+                        <div class="bg-gray-50 p-6 rounded-lg border border-gray-200 text-center">
+                            <div class="text-6xl mb-4">🚓 🚁</div>
+                            <h3 class="text-2xl font-bold text-[#366E8A]">End Pursuits Safely</h3>
+                            <p class="text-gray-600 my-4">Allow ground units to back off while a covert drone tracks a fleeing vehicle. This de-escalates the situation, reduces public risk, and enables a safe apprehension when the vehicle stops.</p>
+                             <div class="bg-[#003F5C] text-white p-4 rounded-lg inline-block">
+                                <p class="text-4xl font-black">95%</p>
+                                <p class="text-sm font-semibold">Reduction in Pursuit-Related Collisions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="ecosystem" class="mb-12">
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <h2 class="text-3xl font-bold text-center mb-2 text-[#003F5C]">The Power of Integration: A Common Operating Picture</h2>
+                    <p class="text-center text-lg mb-8 text-gray-600">The true advantage lies not in a single drone, but in a fully integrated ecosystem that shatters information silos and delivers a unified, real-time view of the incident to everyone who needs it.</p>
+                    <div class="flex flex-col items-center justify-center">
+                        <div class="relative w-full max-w-3xl">
+                            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 bg-[#003F5C] rounded-full flex items-center justify-center text-center shadow-2xl z-10">
+                                <div class="text-white p-4">
+                                    <p class="font-extrabold text-2xl">AWARE</p>
+                                    <p class="text-sm font-light">Command Central</p>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-2 gap-x-16 gap-y-10 md:grid-cols-4 md:gap-4">
+                                <div class="flex flex-col items-center justify-center text-center p-4 rounded-lg h-32">
+                                    <div class="text-4xl p-3 rounded-full icon-bg mb-2">🚁</div>
+                                    <p class="font-semibold text-[#003F5C]">Brinc Drones</p>
+                                </div>
+                                <div class="flex flex-col items-center justify-center text-center p-4 rounded-lg h-32">
+                                    <div class="text-4xl p-3 rounded-full icon-bg mb-2">📻</div>
+                                    <p class="font-semibold text-[#003F5C]">APX NEXT</p>
+                                </div>
+                                <div class="flex flex-col items-center justify-center text-center p-4 rounded-lg h-32">
+                                    <div class="text-4xl p-3 rounded-full icon-bg mb-2">📹</div>
+                                    <p class="font-semibold text-[#003F5C]">Fixed Video</p>
+                                </div>
+                                <div class="flex flex-col items-center justify-center text-center p-4 rounded-lg h-32">
+                                    <div class="text-4xl p-3 rounded-full icon-bg mb-2">📞</div>
+                                    <p class="font-semibold text-[#003F5C]">911/CAD</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="conclusion" class="mt-12">
+                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-center">
+                    <div class="bg-[#003F5C] text-white p-8 rounded-lg shadow-lg">
+                        <p class="text-6xl mb-4">🏢🔗🚁</p>
+                        <h3 class="text-3xl font-bold text-white">Maximize Your Investment</h3>
+                        <p class="text-lg font-light text-[#B8D4E3] mt-2">Activate the full potential of the Public Safety Campus and turn a generational investment in infrastructure into a generational leap in capability.</p>
+                    </div>
+                    <div class="bg-[#003F5C] text-white p-8 rounded-lg shadow-lg">
+                        <p class="text-6xl mb-4">🛡️</p>
+                        <h3 class="text-3xl font-bold text-white">Mitigate Your Risk</h3>
+                        <p class="text-lg font-light text-[#B8D4E3] mt-2">Navigate complex challenges with tools that enhance de-escalation, transparency, and accountability, building trust with the community.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <footer class="text-center mt-12 py-4">
+                <p class="text-sm text-[#003F5C]">Motorola Solutions &copy; 2025. This infographic is for discussion purposes only.</p>
+            </footer>
+
+        </div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>
